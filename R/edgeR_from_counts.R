@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : craniofacial-wnt-rnaseq
+# File        : R/edgeR_from_counts.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Full edgeR quasi-likelihood pipeline. REQUIRES RAW COUNTS, which are not in
 # the DESeq2 results file. Provide:
 #   data/raw/counts.csv   genes x samples integer matrix, first column = gene_id

@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : craniofacial-wnt-rnaseq
+# File        : R/03_geneset_analysis.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Competitive gene set tests (limma::cameraPR) for:
 #   (a) Wnt/b-catenin target sets from Doumpas et al., EMBO J 2019 (Table EV1)
 #   (b) curated craniofacial, cartilage, bone and control gene sets
