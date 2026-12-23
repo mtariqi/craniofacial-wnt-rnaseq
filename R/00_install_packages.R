@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : craniofacial-wnt-rnaseq
+# File        : R/00_install_packages.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Install everything the pipeline needs (run once).
 cran <- c("readxl")
 bioc <- c("edgeR", "limma")

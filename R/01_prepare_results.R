@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : craniofacial-wnt-rnaseq
+# File        : R/01_prepare_results.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Load the DESeq2 results table, clean it, and derive a signed statistic.
 source("R/utils.R")
 

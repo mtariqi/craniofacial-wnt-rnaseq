@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : craniofacial-wnt-rnaseq
+# File        : R/02_qc_plots.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Distribution checks and overview plots for the mutant vs control comparison.
 source("R/utils.R")
 res <- readRDS(file.path(cfg$tab, "deseq2_clean.rds"))
